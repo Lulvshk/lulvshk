@@ -17,7 +17,7 @@ I am an Information Systems Engineering student at the Universidad Tecnológica 
 
 ## Contact me
 <span>
-	<a href="www.linkedin.com/in/lulvshk"> 
+	<a href="https://www.linkedin.com/in/lulvshk"> 
 		<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 	</a>
 	<a href="mailto:aguerolucasjose@gmail.com">
